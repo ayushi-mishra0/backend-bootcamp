@@ -1,0 +1,1 @@
+End today's session: update PROGRESS.md (mark the day complete, advance "Current day"), summarize in 3 lines what I learned, and list what to review tomorrow. Suggest a git commit message for today's work.
