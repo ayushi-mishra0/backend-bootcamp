@@ -1,2 +1,7 @@
 # Local Claude Code settings
 .claude/settings.local.json
+
+# Node
+node_modules/
+*.log
+.env
